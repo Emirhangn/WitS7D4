@@ -95,7 +95,7 @@ const Login = ({ onLoginSuccess }) => {
               checked={formData.terms}
               onChange={handleChange}
             />
-            Şartları kabul ediyorum
+            Şartları Kabul Ediyorum
           </label>
         </div>
 
